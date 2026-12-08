@@ -1,5 +1,16 @@
 [
   {
+    "title": "ETSI announces EN 301 549 fourth edition alongside new accessible emergency communications standard EN 303 919",
+    "summary": "ETSI published a press release confirming two European standards developed to support the European Accessibility Act: the fourth edition of EN 301 549 for ICT products and services, and EN 303 919, a new standard on accessibility and interoperability of emergency communications. ETSI says the revised EN 301 549 was produced by its Technical Committee Human Factors with CEN and CENELEC at the European Commission's request, and strengthens coverage of cognitive, language and learning disabilities.",
+    "category": "Standards Updates",
+    "jurisdiction": "EU",
+    "countryCode": "EU",
+    "date": "2026-11-17",
+    "sourceUrl": "https://www.etsi.org/newsroom/press-releases/etsi-advances-digital-accessibility-across-europe-with-two-standards/",
+    "sourceName": "ETSI",
+    "id": "2026-11-17-etsi-announces-en-301-549-fourth-edition-alongsid"
+  },
+  {
     "title": "Swedish regulator Digg finds accessibility failings on the Equality Ombudsman's website, including linked documents",
     "summary": "On 29 September 2026 Sweden's Agency for Digital Government (Digg) issued a formal remark on accessibility deficiencies on the Equality Ombudsman's website do.se, following a review carried out between 29 April and 18 June 2026. The decision establishes that public authorities remain responsible for the accessibility of documents they link to from their sites.",
     "category": "Rulings & Enforcement",
