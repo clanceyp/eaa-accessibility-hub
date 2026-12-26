@@ -137,6 +137,14 @@
     "sourceName": "EUR-Lex — Directive (EU) 2016/2102, Article 12"
   },
   {
+    "title": "European Accessibility Act enters into force",
+    "detail": "Directive (EU) 2019/882 (the European Accessibility Act) was published in the Official Journal L 151 on 7 June 2019 and entered into force on the twentieth day after publication, 27 June 2019. Entry into force started the clocks for the 28 June 2022 transposition deadline and the 28 June 2025 application date, and it is the legal basis under which EN 301 549 is being revised as a harmonised standard for ICT products and services.",
+    "date": "2019-06-27",
+    "sourceUrl": "https://eur-lex.europa.eu/eli/dir/2019/882/oj",
+    "sourceName": "EUR-Lex — Directive (EU) 2019/882",
+    "id": "2019-06-27-european-accessibility-act-enters-into-force"
+  },
+  {
     "id": "eaa-adopted",
     "date": "2019-04-17",
     "title": "European Accessibility Act adopted",
